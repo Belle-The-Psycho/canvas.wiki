@@ -1,7 +1,10 @@
+What is the game.
 Joe getting bombed in an orphanage
 
+How to win/lose.
 You have to successfully bomb Joe within the time limit.
 
+Controls.
 You can control where the bomb is dropped from. You 
 
 list functions needed
