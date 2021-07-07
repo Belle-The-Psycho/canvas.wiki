@@ -1,10 +1,14 @@
-What is the game
+Joe getting bombed in an orphanage
 
-How do you win/lose
+You have to successfully bomb Joe within the time limit.
 
-what controls
+You can control where the bomb is dropped from. You 
 
 list functions needed
-*behaviour in the func
+*Joe spawning in random places in the orphanage.
+*The bomb being able to be controlled.
+*Controlling where the bomb is dropped from.
+*
 
 list vrs / consts needed
+*Everything.
